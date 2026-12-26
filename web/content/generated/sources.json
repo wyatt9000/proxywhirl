@@ -176,7 +176,7 @@
       "timeout": 30000
     },
     {
-      "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt",
+      "url": "https://github-proxy-list.shawty.club/http.txt",
       "format": "plain_text",
       "render_mode": "auto",
       "protocol": "http",
@@ -186,7 +186,7 @@
       "timeout": 30000
     },
     {
-      "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt",
+      "url": "https://github-proxy-list.shawty.club/https.txt",
       "format": "plain_text",
       "render_mode": "auto",
       "protocol": "https",
@@ -416,7 +416,7 @@
       "timeout": 30000
     },
     {
-      "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt",
+      "url": "https://github-proxy-list.shawty.club/socks4.txt",
       "format": "plain_text",
       "render_mode": "auto",
       "protocol": "socks4",
@@ -616,7 +616,7 @@
       "timeout": 30000
     },
     {
-      "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt",
+      "url": "https://github-proxy-list.shawty.club/socks5.txt",
       "format": "plain_text",
       "render_mode": "auto",
       "protocol": "socks5",

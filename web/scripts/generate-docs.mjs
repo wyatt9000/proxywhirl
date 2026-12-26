@@ -76,6 +76,7 @@ function hostLabel(url) {
       const [, owner, repo] = parsed.pathname.split("/")
       return `${owner}/${repo}`
     }
+    if (parsed.hostname === "github-proxy-list.shawty.club") return "Tsprnay/Proxy-lists"
     if (parsed.hostname === "cdn.jsdelivr.net") {
       const parts = parsed.pathname.split("/")
       const ghIndex = parts.findIndex((part) => part.startsWith("gh"))

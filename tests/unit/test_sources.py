@@ -296,6 +296,11 @@ class TestGetSourceName:
         assert "repo" in name
         assert "PROXIES" in name
 
+    def test_tsprnay_custom_domain(self):
+        """Test Tsprnay/Proxy-lists naming on its own domain."""
+        source = ProxySourceConfig(url="https://github-proxy-list.shawty.club/socks5.txt")
+        assert _get_source_name(source) == "Tsprnay/Proxy-lists (SOCKS5)"
+
     def test_geonode_http(self):
         """Test GeoNode HTTP source naming."""
         source = ProxySourceConfig(url="https://proxylist.geonode.com/api/proxy-list?limit=500")
